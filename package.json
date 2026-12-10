@@ -4,10 +4,22 @@
   "type": "module",
   "private": true,
   "scripts": {
+    "build": "bun run index.ts build",
+    "sync": "bun run index.ts sync",
+    "publish": "bun run index.ts publish",
+    "preview": "bun run index.ts serve",
     "typecheck": "bun check"
   },
+  "dependencies": {
+    "highlight.js": "^11.12.0",
+    "katex": "^0.19.1",
+    "markdown-it": "^15.0.3",
+    "pele": "^1.13.0",
+    "yaml": "^2.9.1"
+  },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "@types/katex": "^0.16.8"
   },
   "peerDependencies": {
     "typescript": "^7"
